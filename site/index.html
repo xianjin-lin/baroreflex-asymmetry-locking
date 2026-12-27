@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two breaths, one pressure wave</title>
+<meta name="description" content="Animations that accompany a study of blood pressure oscillations in a delayed baroreflex model.">
+<meta property="og:title" content="Two breaths, one pressure wave"><meta property="og:description" content="Animations that accompany a study of blood pressure oscillations in a delayed baroreflex model."><meta property="og:image" content="https://xianjin-lin.github.io/baroreflex-asymmetry-locking/card.png"><meta property="og:url" content="https://xianjin-lin.github.io/baroreflex-asymmetry-locking/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#loop">Skip the first animation</a>
+<nav><a class="mark" href="#top" aria-label="Top of the page"><img src="logo.svg" alt=""></a><div><a href="#loop">Loop</a><a href="#edges">Rhythm</a><a href="#gather">Locking</a><a href="#cite">Cite</a></div></nav>
+<main id="top">
+<section class="hero" id="ring">
+  <div class="view" data-clip="ring_two"><canvas tabindex="0" role="img" aria-label="Path of the pressure wave. One turn around the axis is one breath. Drag to turn it, or use the arrow keys."></canvas><span class="mark2" aria-hidden="true">X. Lin et al., 2026</span></div>
+  <div class="words">
+    <h1>Two breaths,<br>one pressure wave</h1>
+    <p>Blood pressure carries a slow wave of about ten seconds, and breathing can lock it. These animations show how this happens in a mathematical model of the baroreflex, the control loop behind the wave. One turn of the ring is one breath.</p>
+    <div class="seg" role="group" aria-label="Pattern"><button data-c="ring_two" aria-pressed="true">Two breaths</button><button data-c="ring_three">Three breaths</button><button data-c="ring_open">Never closes</button><button data-c="ring_chaos">Chaos</button></div>
+    <p class="say" aria-live="polite"></p>
+    <p class="demo"><span>▶ Demo</span><button data-demo="en">English</button><button data-demo="zh" lang="zh-CN">中文</button></p>
+  </div>
+</section>
+
+<section class="ch" id="loop"><div class="head"><h2>The correction always comes late</h2><p>The baroreflex reads the pressure, but its answer acts a few seconds later. With a long delay, the pressure keeps rising and falling by itself, and even a strong push cannot stop it. With a short delay, every disturbance dies out.</p></div>
+  <div class="view" data-clip="live_push"><video muted loop playsinline disablepictureinpicture preload="auto" tabindex="0" role="slider" aria-label="Pressure over time. Drag to move through the animation." aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></video></div>
+  <div class="ctl"><div class="seg" role="group" aria-label="Delay"><button data-c="live_push" aria-pressed="true">Long delay</button><button data-c="live_short">Short delay</button></div><button class="play">Pause</button><input class="time" type="range" min="0" max="1" step="any" value="0" aria-label="Time"></div>
+  <p class="say" aria-live="polite"></p>
+</section>
+
+<section class="ch" id="edges"><div class="head"><h2>The rhythm lives between two edges</h2><p>Each thread is the rhythm of the loop at one operating point. Near the center, the wave is large. Toward either edge, it shrinks to nothing, and beyond the edges the pressure rests. Move the slider from one edge to the other.</p></div>
+  <div class="view" data-clip="bell" data-mode="slide"><video muted loop playsinline disablepictureinpicture preload="auto" tabindex="0" role="slider" aria-label="Rhythms of the loop, side by side. Drag to choose an operating point." aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></video></div>
+  <div class="ctl"><label>Operating point<input class="time" type="range" min="0" max="1" step="any" value="0.5"></label></div>
+</section>
+
+<section class="ch" id="gather"><div class="head"><h2>Breathing gathers the scattered</h2><p>Hundreds of copies of the model start at different moments of the wave, and all of them breathe together. When breathing locks the wave, they gather in two or three groups. At other breathing rates, they stay spread along a closed curve.</p></div>
+  <div class="view" data-clip="swarm_two"><video muted loop playsinline disablepictureinpicture preload="auto" tabindex="0" role="slider" aria-label="Many solutions of the model. Drag to move through the animation." aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></video></div>
+  <div class="ctl"><div class="seg" role="group" aria-label="Pattern"><button data-c="swarm_two" aria-pressed="true">Two groups</button><button data-c="swarm_three">Three groups</button><button data-c="swarm_open">No groups</button></div><button class="play">Pause</button><input class="time" type="range" min="0" max="1" step="any" value="0" aria-label="Time"></div>
+  <p class="say" aria-live="polite"></p>
+</section>
+
+<section class="ch" id="cite"><div class="head"><h2>The article</h2><div><p class="title">Asymmetry and nonlinear dynamics analysis of blood pressure oscillations in a delayed baroreflex model</p><p class="who"><span><a href="https://orcid.org/0009-0002-4046-7302">Xianjin Lin</a><sup>1</sup></span><span><a href="https://orcid.org/0009-0000-4174-6587">Erhao Sun</a><sup>1</sup></span><span><a href="https://orcid.org/0000-0003-2353-8615">Liyang Yu</a><sup>1,*</sup></span><span><a href="https://orcid.org/0009-0009-9597-8442">Zhonglou Luo</a><sup>1</sup></span><span><a href="https://orcid.org/0009-0005-6093-5603">Rui Tian</a><sup>1</sup></span><span><a href="https://orcid.org/0000-0001-8932-6792">Wangcai Ding</a><sup>2,3</sup></span></p><p class="fine"><sup>1</sup>Qinghai University, Xining, China<br><sup>2</sup>Lanzhou Jiaotong University, Lanzhou, China<br><sup>3</sup>Xi’an Traffic Engineering Institute, Xi’an, China<br><sup>*</sup>Corresponding author</p><p class="fine">Manuscript, 2026. The other figures and the results will appear with the article.</p></div></div></section>
+</main>
+<footer><p>Theoretical model study. Not a medical device or a diagnostic tool.</p><p>© 2026 the authors. The animations may not be reused without permission. Typeset in TeX Gyre Adventor and TeX Gyre Heros (GUST e-foundry).</p></footer>
+<div id="bar" hidden><i></i><button id="bp">Back</button><button id="bh">Pause</button><p id="bc" aria-live="polite"></p><button id="bn">Next</button><button id="bl"></button><button id="bx">Close</button></div>
+<script src="rings.js"></script><script src="ring.js"></script><script src="view.js"></script>
+</body>
+</html>
